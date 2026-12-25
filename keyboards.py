@@ -1,11 +1,11 @@
-from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
+from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 inline_markup = InlineKeyboardMarkup(
-    inline_keyboard=[
+    inline_button=[
         [
             InlineKeyboardButton(
-                text='🚀 Тестовая кнопка',
-                url='https://t.me/centaroy_vpnbot',
+                text='🚀 Подключиться',
+                url='https://t.me/centaroy_vpnbot?start=ad_cc8a9b812a1',
                 style='success'
             )
         ]
