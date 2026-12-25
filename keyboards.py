@@ -1,7 +1,7 @@
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 inline_markup = InlineKeyboardMarkup(
-    inline_button=[
+    inline_keyboard=[
         [
             InlineKeyboardButton(
                 text='🚀 Подключиться',
